@@ -1,6 +1,24 @@
 # lenovo-bios-autopatcher
 Since Badcaps forum now requires a paid account to access download links, the lenovo bios auto-patcher from Knucklegrumble cannot be accessed. I paid the £6 and have re-uploaded the source code here. As per Knucklegrumble's forum post: "You CAN download it, modify it, redistribute it".
 
+## Running it
+
+You need Python installed. From the repo folder:
+
+- **Linux / macOS:** `./autopatch <your_bios_dump.bin>`
+- **Windows:** `autopatch.cmd <your_bios_dump.bin>`
+
+(The pasted forum post below mentions `autopatch.sh`; in this repo the Linux
+launcher is just `autopatch`, with no extension.)
+
+**Before you flash anything:** dump your BIOS chip two or three times and diff
+the dumps to confirm you have a clean, uncorrupted original. That original is
+the only way to recover the board if a patch goes wrong. Flashing a bad image
+can brick the machine. Use at your own risk.
+
+Supported machines are the volume files under `patch/VOLUMES/`. For terms and
+credits see [NOTICE](NOTICE).
+
 [Original Badcaps forum post](https://www.badcaps.net/forum/troubleshooting-hardware-devices-and-electronics-theory/troubleshooting-laptops-tablets-and-mobile-devices/bios-requests-only/78215-lenovo-bios-auto-patcher-for-supervisor-password-removal)
 
 This is the forum post, pasted here:
