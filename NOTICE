@@ -1,0 +1,22 @@
+NOTICE - lenovo-bios-autopatcher
+
+This repository is a re-upload of the "Lenovo BIOS Auto-Patcher for Supervisor
+Password Removal", originally posted by Knucklegrumble on the badcaps.net forum:
+https://www.badcaps.net/forum/troubleshooting-hardware-devices-and-electronics-theory/troubleshooting-laptops-tablets-and-mobile-devices/bios-requests-only/78215-lenovo-bios-auto-patcher-for-supervisor-password-removal
+
+Per the original author's stated terms:
+
+  "THIS SCRIPT IS FREE AND IS INTENDED FOR EDUCATIONAL PURPOSES ONLY.
+   You CAN download it, modify it, redistribute it, etc. I only ask that you
+   DON'T sell it or try to make a profit from it, and that you please credit
+   the authors for the time and work they put into it."
+
+Credits:
+  - Auto-patcher Python script: Knucklegrumble
+  - DXE drivers and patch volume files: badcaps.net community contributors
+    (see the forum thread). Individual machine patches credit their source in
+    the commit that added them (e.g. the L390 volume: volinakis).
+  - This re-upload and ongoing maintenance: suds-mcduff
+
+No warranty. Patching BIOS firmware is risky and may permanently damage your
+hardware. Always keep a verified original dump. Use at your own risk.
